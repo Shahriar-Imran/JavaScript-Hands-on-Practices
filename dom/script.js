@@ -9,3 +9,14 @@ const date = document.querySelector('.Date');
 date.innerHTML = "Date: " + Date();
 
 para.style.color = "blue";
+
+const btn = document.querySelector('.ViewDate');
+
+btn.addEventListener('click', function() {
+    document.querySelector('.today-date').innerHTML = Date();
+})
+
+document.addEventListener('mousemove', (event)=> {
+    const moveMouse = document.getElementById('mouse-position');
+    moveMouse.innerHTML = "X: " + event.clientX + "<br>" + " Y: " + event.clientY;
+})
