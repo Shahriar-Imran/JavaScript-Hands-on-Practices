@@ -8,3 +8,4 @@ img.src = "../images/159-5000x2460.jpg";
 const date = document.querySelector('.Date');
 date.innerHTML = "Date: " + Date();
 
+para.style.color = "blue";
