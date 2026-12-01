@@ -56,3 +56,8 @@ document.getElementById("last-index").innerHTML =
 function myFunction(value, index, array) {
     return value > 30;
 }
+myAr.push(100);
+myAr.sort(function(a, b) {return a - b});
+document.getElementById('sorted-array').innerHTML = myAr;
+myAr.reverse();
+document.getElementById("reversed-array").innerHTML = myAr;
