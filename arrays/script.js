@@ -18,3 +18,24 @@ fruits.forEach((value) => {
 
 text += "</ol>";
 elements.innerHTML = text;
+
+const myObj = {
+    name: "John",
+    age: 30,
+    cars: [
+        { name: "Ford", models: ["Fiesta", "Focus", "Mustang"] },
+        { name: "BMW", models: ["320", "X3", "X5"] },
+        { name: "Fiat", models: ["500", "Panda"] }
+    ]
+};
+
+text = "";
+
+for (let car of myObj.cars) {
+    text += "<h3>" + car.name + "</h3>"
+    for(let model of car.models) {
+        text += model + "<br>";
+    }
+}
+
+document.getElementById('nested-elements').innerHTML = text;
