@@ -39,3 +39,20 @@ for (let car of myObj.cars) {
 }
 
 document.getElementById('nested-elements').innerHTML = text;
+
+const myAr = [27, 30, 45, 40, 42, 29, 35];
+let first = myAr.find(myFunction);
+let last = myAr.findLast(myFunction);
+let firstIdx = myAr.findIndex(myFunction);
+let lastIdx = myAr.findLastIndex(myFunction);
+
+document.getElementById("all-elements").innerHTML = myAr;
+document.getElementById("first-element").innerHTML = "The first element over 30 is " + first;
+document.getElementById("last-element").innerHTML = "The last element over 30 is " + last;
+document.getElementById("first-index").innerHTML = "The first index having over 30 is " + firstIdx;
+document.getElementById("last-index").innerHTML =
+    "The last index having over 30 is " + lastIdx;
+
+function myFunction(value, index, array) {
+    return value > 30;
+}
