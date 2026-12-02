@@ -61,3 +61,13 @@ myAr.sort(function(a, b) {return a - b});
 document.getElementById('sorted-array').innerHTML = myAr;
 myAr.reverse();
 document.getElementById("reversed-array").innerHTML = myAr;
+
+setTimeout(function() {
+    let demo = document.getElementById("set-timeout");
+    demo.innerHTML = "Hello!" + "<br>";
+}, 3000)
+
+setInterval(function() {
+    const date = new Date();
+    document.getElementById('time-interval').innerHTML = date.toLocaleTimeString();
+}, 1000);
