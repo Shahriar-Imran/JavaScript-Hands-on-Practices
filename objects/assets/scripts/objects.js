@@ -1,14 +1,30 @@
-let person = {
-    "first-name": "Max",
-    age: 30,
-    hobbies: ["Sports", "Cooking"],
-    greet: function () {
-        alert("Hi there!");
-    },
-    1.5: "hello",
+const addMovieBtn = document.getElementById("add-movie-btn");
+const searchBtn = document.getElementById("search-btn");
+
+const movies = [];
+
+const addMovieHandler = () => {
+    const title = document.getElementById("title").value;
+    const extraName = document.getElementById("extra-name").value;
+    const extraValue = document.getElementById("extra-value").value;
+
+    if (
+        title.trim() === "" ||
+        extraName.trim() === "" ||
+        extraValue.trim() === ""
+    ) {
+        return;
+    }
+
+    const newMovie = {
+        info: {
+            title, 
+            [extraName]: extraValue
+        }
+    }
+
+    movies.push(newMovie);
+    console.log(newMovie);
 };
 
-person.isAdmin = true;
-delete person.age;
-console.log(person["first-name"]);
-console.log(person[1.5]);
+addMovieBtn.addEventListener('click', addMovieHandler);
